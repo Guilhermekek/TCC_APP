@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { StyleSheet, Text, View } from 'react-native';
 
 export default function AboutScreen() {
@@ -19,3 +20,26 @@ const styles = StyleSheet.create({
     color: '#fff',
   },
 });
+=======
+import { StyleSheet, Text, View } from 'react-native';
+
+export default function AboutScreen() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.text}>Criado por guilherme</Text>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#25292e',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  text: {
+    color: '#fff',
+  },
+});
+>>>>>>> Home
